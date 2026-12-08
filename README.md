@@ -181,6 +181,7 @@ Tools to create vector artwork from scratch or by conversion from other formats.
 - [Maker.js](https://maker.js.org) - Library for creating 2D vector drawings for CNC and laser cutter machines.
 - [Turtletoy](https://turtletoy.net) - Browser-based JavaScript turtle graphics API with SVG export.
 - [cozyvec](https://github.com/brubsby/cozyvec) - Web/Standalone terminal environment for plotter art and tweet plots.
+- [Play Color by Number Vector Studio](https://playcolorbynumber.com/photo-to-color-by-number) - Client-side OKLab photo-to-vector converter that traces watertight shared-arc SVG/PDF outlines ([open-source palette core](https://github.com/soler-yang/color-by-number-palette)).
 - [makio135/plotter](https://observablehq.com/collection/@makio135/plotter) - An [Observable](https://observablehq.com/) notebook collection full of plotter-oriented work.
 - [PlotterFun](https://mitxela.com/plotterfun/) - Browser-based Image to SVG converter similar to SquiggleDraw.
 - [SVG.js](https://svgjs.dev/) - Dependency-free lightweight library for creating, manipulating, and animating SVG.
