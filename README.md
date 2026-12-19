@@ -131,6 +131,7 @@ G-code is a text-based standard for controlling CNC machines. Though it was desi
 - [gcode-generative-for-processing](https://github.com/o0morgan0o/gcode-generative-for-processing) - Processing library, aiming to create gcode from simple shapes. (Designed for usage with the Creality CR10)
 - [gcodeplot](https://github.com/arpruss/gcodeplot) - Python utility to convert SVG and HPGL to G-code for a 3-axis CNC machine.
 - [fabnodes](https://extensions.blender.org/add-ons/fabnodes/) - Blender add-on to export geometry node toolpaths as G-code.
+- [3DPlotter.app](https://3dplotter.app) - Browser-based SVG, city map, and single-line text to G-code generator for 3D printer pen plotters (Bambu Lab, Prusa, Ender), with dry-run previews and layered SVG/PNG exports.
 
 ### Plotter Control
 
