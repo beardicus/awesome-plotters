@@ -209,6 +209,7 @@ Tools to manipulate and optimize vector-based file formats.
 - [svg-crowbar](https://github.com/NYTimes/svg-crowbar) - Chrome-only bookmarklet for extracting SVG from an HTML document.
 - [vpype](https://github.com/abey79/vpype) - Plotter-focused Python-based CLI utility for generating and manipulating SVGs, including scaling and optimizing paths.
 - [SVG Cropper](https://msurguy.github.io/svg-cropper-tool/) - A browser-based tool to crop SVGs using different primitives, custom shapes, or other SVGs.
+- [SVG Checker](https://rel8ble.github.io/cutpath/svg-checker/) - A browser-based tool that flags live text, linked images, masks, high path counts, and missing physical size in an SVG before cutting or plotting.
 
 ### Fonts
 
